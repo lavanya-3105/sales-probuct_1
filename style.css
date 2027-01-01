@@ -1,0 +1,174 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #FAF8FC;
+    color: #333;
+}
+
+/* Header */
+
+header {
+    background: #49316B;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+/* Navigation */
+
+nav {
+    background: #684C8B;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #FFD6A5;
+}
+
+/* Welcome Section */
+
+.welcome {
+    background: #F0EAF8;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.welcome h2 {
+    color: #49316B;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+/* Product Section */
+
+section {
+    padding: 30px;
+}
+
+section h2 {
+    text-align: center;
+    color: #49316B;
+    margin-bottom: 25px;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.product {
+    background: #FFFFFF;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+    border: 1px solid #E2D8EF;
+    box-shadow: 0 3px 10px #ddd;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+    background: #F3EDFA;
+}
+
+.product h3 {
+    color: #49316B;
+    margin-bottom: 12px;
+}
+
+.product p {
+    margin-bottom: 15px;
+    color: #555;
+}
+
+/* Buttons */
+
+button {
+    background: #684C8B;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #49316B;
+}
+
+/* Product Details */
+
+#productDetails {
+    background: #EEE6F7;
+    margin: 25px;
+    border-radius: 12px;
+}
+
+#details {
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    line-height: 2;
+}
+
+/* Shopping Cart */
+
+#cart {
+    background: white;
+    margin: 25px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #ddd;
+    line-height: 2;
+}
+
+#cart h3 {
+    color: #49316B;
+}
+
+#finalPrice {
+    color: #198754;
+}
+
+/* Footer */
+
+footer {
+    background: #49316B;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 650px) {
+
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+}
